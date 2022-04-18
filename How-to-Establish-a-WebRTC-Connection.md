@@ -35,3 +35,9 @@ Connect to the Signaling Server from React Frontend
 <p align="center">
   <img width="320" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/pc/02.png">
 </p>
+
+ 3. If you enter the IP/Port correctly, you will see the notification.
+
+<p align="center">
+  <img width="320" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/pc/03.png">
+</p>
