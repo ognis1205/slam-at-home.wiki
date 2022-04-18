@@ -51,6 +51,6 @@ Connect to the Signaling Server from React Frontend
  5. Select a desired device. After the WebRTC stream is established (this is also notified), click the WebRTC menu.
 
 <p align="center" float="left">
-  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/mobile/05.jpg">
-  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/mobile/06.jpg">
+  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/pc/05.png">
+  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/pc/06.png">
 </p>
