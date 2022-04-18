@@ -7,4 +7,4 @@ Table of Contents
 ==============================
 
  - [How to Deploy the System](wiki/How-to-Deploy-the-System)
- - [How to Establish a WebRTC Connection](wiki/Page-Name)
+ - [How to Establish a WebRTC Connection](wiki/How-to-Establish-a-WebRTC-Connection)
