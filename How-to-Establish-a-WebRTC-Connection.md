@@ -23,3 +23,9 @@ Connect to the Signaling Server from iOS Camera
 
 Connect to the Signaling Server from React Frontend
 ==============================
+
+ 1. Access to the frontend application and click the settings menu. After launching the camera, press the gear icon and open the settings view.
+
+<p align="center">
+  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/pc/01.jpg">
+</p>
