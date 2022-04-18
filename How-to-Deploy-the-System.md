@@ -5,5 +5,8 @@ Deploy the System Manually
  2. [Deploy React/Frontend](https://github.com/ognis1205/slam-at-home/tree/main/react-frontend)
  3. [Deploy iOS/Camera](https://github.com/ognis1205/slam-at-home/tree/main/iOSCamera)
 
-Deploy the System by using Kubernetes
+Deploy the System to minikube
 ==============================
+
+ 2. [Apply Kubernetes Objects](https://github.com/ognis1205/slam-at-home/tree/main/environments)
+ 3. [Deploy iOS/Camera](https://github.com/ognis1205/slam-at-home/tree/main/iOSCamera)
