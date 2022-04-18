@@ -41,3 +41,16 @@ Connect to the Signaling Server from React Frontend
 <p align="center">
   <img width="320" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/pc/03.png">
 </p>
+
+ 4. When a camera device is connected to the signaling server, you will see the notification message.
+
+<p align="center">
+  <img width="320" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/pc/04.png">
+</p>
+
+ 5. Select a desired device. After the WebRTC stream is established (this is also notified), click the WebRTC menu.
+
+<p align="center" float="left">
+  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/mobile/05.jpg">
+  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/mobile/06.jpg">
+</p>
