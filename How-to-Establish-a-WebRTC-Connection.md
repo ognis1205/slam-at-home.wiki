@@ -4,21 +4,21 @@ Connect to the Signaling Server from iOS Camera
  1. Open the application and tap the camera icon. After launching the camera, press the gear icon and open the settings view.
 
 <p align="center" float="left">
-  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/01.jpg">
-  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/02.jpg">
+  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/mobile/01.jpg">
+  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/mobile/02.jpg">
 </p>
 
  2. Enter the IP address and the port number of the signaling server and toggle the connect button.
  
 <p align="center" float="left">
-  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/03.jpg">
-  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/04.jpg">
+  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/mobile/03.jpg">
+  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/mobile/04.jpg">
 </p>
 
  3. If you enter the IP/Port correctly, you will see the IP address (of the camera) highlighted in green.
  
 <p align="center">
-  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/05.jpg">
+  <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/mobile/05.jpg">
 </p>
 
 Connect to the Signaling Server from React Frontend
