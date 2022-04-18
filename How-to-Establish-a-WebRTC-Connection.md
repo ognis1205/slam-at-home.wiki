@@ -1,19 +1,14 @@
 Connect to the Signaling Server from iOS Camera
 ==============================
 
- 1. Open the application and tap the camera icon.
+ 1. Open the application and tap the camera icon. After launching the camera, press the gear icon and open the settings view.
 
-<p align="center">
+<p align="center" float="left">
   <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/01.jpg">
-</p>
-
- 2. Press the gear icon and open the settings modal view.
- 
- <p align="center">
   <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/02.jpg">
 </p>
 
- 3. Enter the IP address and the port number of the signaling server and toggle the connect button.
+ 2. Enter the IP address and the port number of the signaling server and toggle the connect button.
  
  <p align="center" float="left">
    <img width="256" src="https://raw.githubusercontent.com/wiki/ognis1205/slam-at-home/images/How-to-Establish-a-WebRTC-Connection/03.jpg">
