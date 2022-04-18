@@ -8,5 +8,5 @@ Deploy the System Manually
 Deploy the System to minikube
 ==============================
 
- 2. [Apply Kubernetes Objects](https://github.com/ognis1205/slam-at-home/tree/main/environments)
- 3. [Deploy iOS/Camera](https://github.com/ognis1205/slam-at-home/tree/main/iOSCamera)
+ 1. [Apply Kubernetes Objects](https://github.com/ognis1205/slam-at-home/tree/main/environments)
+ 2. [Deploy iOS/Camera](https://github.com/ognis1205/slam-at-home/tree/main/iOSCamera)
